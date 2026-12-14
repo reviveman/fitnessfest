@@ -1,3 +1,4 @@
+
 import type React from "react"
 import "./globals.css"
 import { Montserrat } from "next/font/google"
@@ -49,7 +50,11 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${montserrat.variable} font-sans`}>
         {/* <Header /> */}
-        <Providers>{children}</Providers>
+        <Providers>
+          <Header />
+          {children}
+          <Footer />
+        </Providers>
         {/* <Footer /> */}
       </body>
     </html>
